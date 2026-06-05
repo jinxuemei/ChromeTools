@@ -1,0 +1,21 @@
+{
+  "name": "clip-desk",
+  "description": "划词便签、稍后读",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@wxt-dev/module-vue": "^1.0.2",
+    "typescript": "^5.7.3",
+    "wxt": "^0.20.26"
+  }
+}

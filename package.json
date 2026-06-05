@@ -1,0 +1,18 @@
+{
+  "name": "browser-extensions",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w clip-desk",
+    "dev:clip": "npm run dev -w clip-desk",
+    "dev:env": "npm run dev -w env-pad",
+    "build": "npm run build -w clip-desk && npm run build -w env-pad",
+    "build:clip": "npm run build -w clip-desk",
+    "build:env": "npm run build -w env-pad",
+    "zip": "npm run zip -w clip-desk && npm run zip -w env-pad",
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "postinstall": "node scripts/generate-icons.mjs"
+  }
+}

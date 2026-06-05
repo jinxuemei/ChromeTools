@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "EnvPad",
+    "description": "扩展名称"
+  },
+  "extDescription": {
+    "message": "环境标识、站点缓存清理",
+    "description": "扩展描述"
+  }
+}
